@@ -1,8 +1,8 @@
 ### <h1>Hey, I`m Juan Augusto 👋</h1>
 <ul>
-  <li>🔭 I’m currently working on personal projects</li>
-  <li>🌱 I’m currently learning about React and JavaScript</li>
-  <li>👯 I’m looking to collaborate on Front-End development</li>
+  <li>🔭 Always learning, always growing</li>
+  <li>🌱 I’m currently working as an AI Engineer</li>
+  <li>👯 I’m looking to collaborate on Full-Stack and AI development</li>
 </ul>
 <div align="center">
   <a href="https://portfoliojuan.netlify.app/" target="blank">
