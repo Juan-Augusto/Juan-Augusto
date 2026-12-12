@@ -1,31 +1,52 @@
-### <h1>Hey, I`m Juan Augusto 👋</h1>
-<ul>
-  <li>🔭 Always learning, always growing</li>
-  <li>🌱 I’m currently working as an AI Engineer</li>
-  <li>👯 I’m looking to collaborate on Full-Stack and AI development</li>
-</ul>
 <div align="center">
-  <a href="https://portfoliojuan.netlify.app/" target="blank">
-  <img height="180em" width="400em" src="https://github-readme-stats.vercel.app/api?username=Juan-Augusto&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" width="400em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juan-Augusto&layout=compact&langs_count=7&bg_color=5,511,115&text_color=CCF&title_color=FCF"/>
+
+# Juan Augusto
+
+**AI Engineer · building agents, full-stack tools and games**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b0f19?style=for-the-badge&logo=netlify&logoColor=5eead4)](https://portfoliojuan.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=60a5fa)](https://www.linkedin.com/in/juan-soares-881877177/)
+[![YouTube](https://img.shields.io/badge/YouTube-0b0f19?style=for-the-badge&logo=youtube&logoColor=f87171)](https://www.youtube.com/channel/UCO_mBpadEe467FAJjNQWD1g)
+
 </div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Juan-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Juan-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Juan-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Juan-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Juan-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Juan-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+
+---
+
+## 👋 About
+
+I build things that sit between **AI and real products**: agent workflows, developer tooling and full-stack apps. I also make small games and study system design and algorithms on the side.
+
+Open to collaborating on **AI agents** and **full-stack** projects.
+
+## 🔨 What I'm building
+
+| Project | What it is |
+| --- | --- |
+| [**toolnotch**](https://github.com/Juan-Augusto/toolnotch) | TypeScript tool, actively developed |
+| [**rto.exe**](https://github.com/Juan-Augusto/rto.exe) | Browser horror game about return-to-office |
+| [**agentic-pro**](https://github.com/Juan-Augusto/agentic-pro) | Python experiments with AI agents |
+| [**hr-interview**](https://github.com/Juan-Augusto/hr-interview) | Interview practice tool |
+| [**internet-speed-test**](https://github.com/Juan-Augusto/internet-speed-test) | Internet speed test, with a [front end](https://github.com/Juan-Augusto/internet-speed-fe) |
+| [**load-balancer**](https://github.com/Juan-Augusto/load-balancer) | Load balancer demo |
+
+<!-- TODO: replace the one-liners above with exact descriptions -->
+
+## 🧰 Stack
+
+![Python](https://skillicons.dev/icons?i=py,fastapi&theme=dark)
+![TypeScript](https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react&theme=dark)
+![Infra](https://skillicons.dev/icons?i=aws,docker,git,postgres&theme=dark)
+
+<sub>AI / agents · Python · Node · NestJS · React · AWS</sub>
+
+## 📈 Activity
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/Juan-Augusto/Juan-Augusto/output/github-contribution-grid-snake.svg)
+
 </div>
-<br>
-<div>
-    <a href="https://www.youtube.com/channel/UCO_mBpadEe467FAJjNQWD1g" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/juannaugusto" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:juanaugusto1@live.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/juan-soares-881877177/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-    
-  
-  ![Snake animation](https://github.com/Juan-Augusto/Juan-Augusto/blob/output/github-contribution-grid-snake.svg)
-  
-</div>
-   
+
+---
+
+<div align="center"><sub>Always shipping something. Check the pinned repos ↑</sub></div>
