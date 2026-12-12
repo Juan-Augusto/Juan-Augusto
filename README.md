@@ -5,7 +5,7 @@
 **AI Engineer · building agents, full-stack tools and games**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0b0f19?style=for-the-badge&logo=netlify&logoColor=5eead4)](https://portfoliojuan.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=60a5fa)](https://www.linkedin.com/in/juan-soares-881877177/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=60a5fa)](https://www.linkedin.com/in/juan--ximenes/)
 [![YouTube](https://img.shields.io/badge/YouTube-0b0f19?style=for-the-badge&logo=youtube&logoColor=f87171)](https://www.youtube.com/channel/UCO_mBpadEe467FAJjNQWD1g)
 
 </div>
